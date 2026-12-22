@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+x64/
+**/x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog/
+*.ipch/
+
+# Runtime data
+NetWatchServer/devices.csv
+NetWatchServer/devices.db
+NetWatchServer/log.csv
