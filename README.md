@@ -5,7 +5,7 @@ A Windows app (C++ / Win32) where a **server dashboard** collects PC information
 
 [🎬 Watch video on LinkedIn]
 
-![Uploading 5050.png…]()
+<img width="1916" height="1018" alt="server png" src="https://github.com/user-attachments/assets/5802b5e0-2554-4cb1-af39-1c3b25d914e3" />
 
 ## ✨ Features
 
